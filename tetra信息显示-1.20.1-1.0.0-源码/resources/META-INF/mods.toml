@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="tetra_info_display"
+version="1.0.0"
+displayName="tetra信息显示"
+description="为 Tetra 的部件、图纸与升级描述自动追加属性影响和计算公式说明，支持工作台/全息台长文本自适应显示，并在鼠标悬停材料时按 Shift 显示材料属性、附加效果与特性。"
+authors="baimor"
+logoFile="logo.png"
+
+[[dependencies.tetra_info_display]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tetra_info_display]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tetra_info_display]]
+    modId="tetra"
+    mandatory=true
+    versionRange="[6.12,)"
+    ordering="AFTER"
+    side="BOTH"
